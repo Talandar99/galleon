@@ -1,6 +1,3 @@
--- ============================================================================
--- 1. UTILITY & BASE DATA DEFINITIONS
--- ============================================================================
 -- Shared Rotated Pictures for Rail Variant
 local pirate_ship_pictures = {
 	rotated = {
