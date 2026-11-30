@@ -36,6 +36,11 @@ data:extend({
 		},
 	},
 })
+if mods["lignumis"] then
+	local technology = data.raw.technology["galleon"]
+	technology.prerequisites = { "wood-science-pack" }
+	technology.unit.ingredients = { { "wood-science-pack", 1 } }
+end
 for i = 1, 7 do
 	local tech = data.raw.technology["stronger-explosives-" .. i]
 	if tech then

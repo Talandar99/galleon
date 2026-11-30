@@ -1,4 +1,10 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.1.2
+Date: 2026-11-30
+  Changes:
+    - galleon technology now requires only wood-science-pack (prerequisite and
+      research cost) when Lignumis is installed
+---------------------------------------------------------------------------------------------------
 Version: 0.1.1
 Date: 2026-08-22
   Changes:
