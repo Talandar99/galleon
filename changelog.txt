@@ -1,4 +1,12 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.3.0
+Date: 2026-12-01
+  Changes:
+    - galleon technology is now unlocked by crafting 100 wood
+    - with Lignumis installed the galleon costs 100 lumber instead of 100 wood and the research
+      trigger requires crafting 100 lumber
+    - with Lignumis installed the galleon recipe can be crafted in the lumber mill
+---------------------------------------------------------------------------------------------------
 Version: 0.2.1
 Date: 2026-11-30
   Changes:

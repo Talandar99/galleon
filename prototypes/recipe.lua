@@ -26,3 +26,9 @@ data:extend({
 		},
 	},
 })
+
+if mods["lignumis"] then
+	local recipe = data.raw.recipe["galleon"]
+	recipe.ingredients = { { type = "item", name = "lumber", amount = 100 } }
+	recipe.categories = { "crafting", "wood-processing" }
+end

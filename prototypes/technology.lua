@@ -8,12 +8,10 @@ data:extend({
 		effects = {
 			{ type = "unlock-recipe", recipe = "galleon" },
 		},
-		unit = {
-			count = 50,
-			ingredients = {
-				{ "automation-science-pack", 1 },
-			},
-			time = 15,
+		research_trigger = {
+			type = "craft-item",
+			item = "wood",
+			count = 100,
 		},
 	},
 	{
@@ -36,11 +34,6 @@ data:extend({
 		},
 	},
 })
-if mods["lignumis"] then
-	local technology = data.raw.technology["galleon"]
-	technology.prerequisites = { "wood-science-pack" }
-	technology.unit.ingredients = { { "wood-science-pack", 1 } }
-end
 for i = 1, 7 do
 	local tech = data.raw.technology["stronger-explosives-" .. i]
 	if tech then
@@ -50,4 +43,13 @@ for i = 1, 7 do
 			modifier = 0.075 * i,
 		})
 	end
+end
+if mods["lignumis"] then
+	local technology = data.raw.technology["galleon"]
+	technology.prerequisites = { "wood-science-pack" }
+	technology.research_trigger = {
+		type = "craft-item",
+		item = "lumber",
+		count = 100,
+	}
 end
