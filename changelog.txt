@@ -1,5 +1,5 @@
 ---------------------------------------------------------------------------------------------------
-Version: 0.1.2
+Version: 0.2.1
 Date: 2026-11-30
   Changes:
     - galleon technology now requires only wood-science-pack (prerequisite and
