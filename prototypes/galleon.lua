@@ -21,6 +21,19 @@ galleon.minable = { mining_time = 1, result = "galleon" }
 galleon.rotation_speed = 0.010
 galleon.inventory_size = 40
 galleon.energy_source = { type = "void" }
+if mods["space-age"] then
+	galleon.surface_conditions =
+	{
+		{
+			property = "gravity",
+			min = 1
+		},
+		{
+			property = "sea_hostility_level",
+			max = 5
+		}
+	}
+end
 galleon.guns = {
 	"galleon-cannon-gun",
 }

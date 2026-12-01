@@ -50,6 +50,19 @@ boat.drive_over_tie_trigger = nil
 boat.factoriopedia_simulation = nil
 boat.corpse = nil
 boat.back_light = nil
+if mods["space-age"] then
+	boat.surface_conditions =
+	{
+		{
+			property = "gravity",
+			min = 1
+		},
+		{
+			property = "sea_hostility_level",
+			max = 5
+		}
+	}
+end
 
 local boat_engine = table.deepcopy(data.raw["locomotive"]["locomotive"])
 boat_engine.name = "galleon_engine"
@@ -68,6 +81,19 @@ boat_engine.selection_priority = 51
 boat_engine.connection_distance = 2.5
 boat_engine.joint_distance = 1.2
 boat_engine.energy_source = { type = "void" }
+if mods["space-age"] then
+	boat_engine.surface_conditions =
+	{
+		{
+			property = "gravity",
+			min = 1
+		},
+		{
+			property = "sea_hostility_level",
+			max = 5
+		}
+	}
+end
 boat_engine.pictures = nil
 boat_engine.water_reflection = nil
 boat_engine.wheels = nil

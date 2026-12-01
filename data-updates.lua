@@ -21,3 +21,8 @@ data:extend({
 		},
 	},
 })
+
+if mods["space-age"] then
+	data.raw["planet"]["vulcanus"].surface_properties["sea_hostility_level"] = 10
+	data.raw["planet"]["aquilo"].surface_properties["sea_hostility_level"] = 7
+end
